@@ -2,9 +2,7 @@
 
 Semua perubahan dan pembaruan penting pada pengembangan aplikasi web **Rumah Singgah** (Platform Adopsi Hewan Peliharaan) — Kelompok 5 dicatat secara kronologis dalam berkas ini.
 
-### Diperbarui (2026-12-06)
-- Penambahan berkas dokumentasi proyek dan halaman antarmuka oleh seluruh anggota tim.
-- Penyesuaian akhir struktur repositori untuk kesiapan publikasi GitHub Pages.
+---
 
 ## [1.3.0] - 2026-12-05
 ### Ditambahkan
@@ -14,16 +12,26 @@ Semua perubahan dan pembaruan penting pada pengembangan aplikasi web **Rumah Sin
 ### Diubah
 - Penyesuaian struktur direktori aset (`assets/img`, `css`, `docs`, `js`) dan pembersihan berkas uji coba pada repositori.
 
+### Diperbarui (2026-12-06)
+- Penambahan berkas halaman antarmuka utama (`index.html`, `hewan.html`) oleh anggota tim.
+- Penyesuaian akhir catatan riwayat perubahan untuk kesiapan publikasi repositori.
+
+---
+
 ## [1.2.0] - 2026-12-04
 ### Ditambahkan
 - Menambahkan berkas panduan kontribusi tim (`CONTRIBUTING.md`).
 - Menambahkan berkas catatan riwayat versi proyek (`CHANGELOG.md`).
+
+---
 
 ## [1.1.0] - 2026-12-03
 ### Ditambahkan
 - Menambahkan berkas lisensi proyek (`LICENSE`) dan konfigurasi `.gitignore`.
 - Menambahkan folder dokumentasi `docs/` beserta berkas `DOKUMENTASI-TEKNIS.md` dan `PANDUAN-PENGGUNA.md`.
 - Menyiapkan direktori aset gambar (`assets/img/.gitkeep`).
+
+---
 
 ## [1.0.0] - 2026-11-29
 ### Ditambahkan
