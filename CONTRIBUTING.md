@@ -27,3 +27,9 @@ Pastikan setiap file yang ditambahkan diletakkan pada folder yang sesuai:
    - Klik ikon pensil (Edit this file) jika ingin memperbarui isi file yang sudah ada.
 3. Tulis Pesan Commit: Isi kolom Commit message dengan keterangan yang jelas mengenai perubahan yang dilakukan (contoh: `Menambahkan file CONTRIBUTING.md` atau `Menambah foto hewan pada katalog`).
 4. Simpan Perubahan: Klik tombol Commit changes untuk menyimpan ke branch `main`.
+
+
+## Daftar Periksa Sebelum Upload
+- [x] Menggunakan akun GitHub mahasiswa yang terdaftar.
+- [x] Nama file dan ekstensi sesuai dengan struktur direktori proyek.
+- [x] Menyertakan pesan *commit* yang jelas dan deskriptif.
