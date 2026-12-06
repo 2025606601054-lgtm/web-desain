@@ -2,6 +2,10 @@
 
 Semua perubahan dan pembaruan penting pada pengembangan aplikasi web **Rumah Singgah** (Platform Adopsi Hewan Peliharaan) — Kelompok 5 dicatat secara kronologis dalam berkas ini.
 
+### Diperbarui (2026-12-06)
+- Penambahan berkas dokumentasi proyek dan halaman antarmuka oleh seluruh anggota tim.
+- Penyesuaian akhir struktur repositori untuk kesiapan publikasi GitHub Pages.
+
 ## [1.3.0] - 2026-12-05
 ### Ditambahkan
 - Inisialisasi repositori kolaborasi tim pada GitHub (`2025606601054-lgtm/web-desain`).
