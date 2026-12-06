@@ -4,6 +4,15 @@ Semua perubahan dan pembaruan penting pada pengembangan aplikasi web **Rumah Sin
 
 ---
 
+## [1.4.0] - 2026-12-06
+### Ditambahkan
+- Pengunggahan berkas halaman antarmuka utama (`index.html`, `hewan.html`) serta berkas kelengkapan repositori oleh anggota tim.
+
+### Diubah
+- Penyempurnaan dokumentasi kontribusi (`CONTRIBUTING.md`) dan catatan riwayat perubahan (`CHANGELOG.md`) untuk kesiapan publikasi GitHub Pages.
+
+---
+
 ## [1.3.0] - 2026-12-05
 ### Ditambahkan
 - Inisialisasi repositori kolaborasi tim pada GitHub (`2025606601054-lgtm/web-desain`).
