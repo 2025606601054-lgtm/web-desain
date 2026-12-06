@@ -33,3 +33,7 @@ Pastikan setiap file yang ditambahkan diletakkan pada folder yang sesuai:
 - [x] Menggunakan akun GitHub mahasiswa yang terdaftar.
 - [x] Nama file dan ekstensi sesuai dengan struktur direktori proyek.
 - [x] Menyertakan pesan *commit* yang jelas dan deskriptif.
+
+
+## Koordinasi & Bantuan
+Jika terdapat kendala teknis saat melakukan pembaruan berkas, silakan diskusikan melalui grup koordinasi **Kelompok 5 Web Desain**.
