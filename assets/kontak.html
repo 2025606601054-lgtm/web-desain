@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak Kami - Adopsi Hewan</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="wrap bar">
+      <a href="index.html" class="logo">Rumah Sahabat</a>
+      <nav id="menu">
+        <a href="index.html">Beranda</a>
+        <a href="hewan.html">Daftar Hewan</a>
+        <a href="kontak.html" aria-current="page">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Konten Utama -->
+  <main class="wrap narrow">
+    <h1>Hubungi Kami</h1>
+    <p class="lead">
+      Punya pertanyaan seputar proses adopsi atau ingin melaporkan hewan yang butuh bantuan? Kirim pesan melalui formulir di bawah ini.
+    </p>
+
+    <form action="#" method="post">
+      <label>
+        Nama Lengkap
+        <input type="text" name="nama" placeholder="Masukkan nama lengkapmu" required>
+      </label>
+
+      <label>
+        Alamat Email atau WhatsApp
+        <input type="text" name="kontak" placeholder="Contoh: nama@email.com / 0812..." required>
+      </label>
+
+      <label>
+        Topik Pertanyaan
+        <select name="topik">
+          <option value="adopsi">Pertanyaan Proses Adopsi</option>
+          <option value="kunjungan">Jadwal Kunjungan Shelter</option>
+          <option value="lainnya">Lainnya</option>
+        </select>
+      </label>
+
+      <label>
+        Pesan
+        <textarea name="pesan" rows="4" placeholder="Tuliskan pesan atau pertanyaanmu di sini..." required></textarea>
+      </label>
+
+      <div class="row">
+        <button type="submit" class="btn">Kirim Pesan</button>
+        <a href="hewan.html" class="btn ghost">Lihat Daftar Hewan</a>
+      </div>
+    </form>
+
+    <address>
+      <strong>Informasi Kontak &amp; Alamat Shelter:</strong><br>
+      Jl. Melati No. 12, Bandar Lampung<br>
+      WhatsApp: 0812-3456-7890<br>
+      Email: info@rumahsahabat.id<br>
+      Jam Operasional: Senin – Sabtu, 09.00 – 17.00 WIB
+    </address>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="wrap">
+      &copy; 2026 Proyek Web Desain Kelompok.
+    </div>
+  </footer>
+
+</body>
+</html>
