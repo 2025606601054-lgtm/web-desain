@@ -110,7 +110,21 @@ const DATA_AWAL = [
     tags: ["Sehat", "Ramah", "Tenang"],
     sifat: "Sangat penurut, tidak takut saat digendong, dan senang berbaring santai di tempat teduh.",
     cerita: "Boba diselamatkan dari area kebun warga dalam kondisi kelelahan. Kini bulunya sudah tumbuh lebat dan bersih, siap menemani keluarga penyayang hewan di rumah baru."
-  }
+  },
+  {
+    id: 9,
+    nama: "Kiwi",
+    jenis: "Burung",
+    usia: "Anak",
+    umur: "5 bulan",
+    emoji: "🦜",
+    foto: "assets/img/burung-kiwi.jpg",
+    bg: "#E1F5FE",
+    status: "Tersedia",
+    tags: ["Jinak", "Ceria", "Aktif"],
+    sifat: "Lincah, suka berkicau riang di pagi hari, dan cepat mengenali suara orang yang merawatnya.",
+    cerita: "Kiwi ditemukan terjatuh dari sarang di dekat taman saat cuaca berangin. Setelah dirawat hingga mampu terbang lincah dan makan mandiri, Kiwi siap diadopsi ke rumah yang hangat."
+  },
 ];
 
 let tambahan = [];
