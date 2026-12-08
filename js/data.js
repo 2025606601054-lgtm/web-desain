@@ -124,7 +124,7 @@ const DATA_AWAL = [
     tags: ["Jinak", "Ceria", "Aktif"],
     sifat: "Lincah, suka berkicau riang di pagi hari, dan cepat mengenali suara orang yang merawatnya.",
     cerita: "Kiwi ditemukan terjatuh dari sarang di dekat taman saat cuaca berangin. Setelah dirawat hingga mampu terbang lincah dan makan mandiri, Kiwi siap diadopsi ke rumah yang hangat."
-  },
+  }
 ];
 
 let tambahan = [];
