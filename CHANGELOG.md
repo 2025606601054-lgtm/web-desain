@@ -3,6 +3,11 @@
 Semua perubahan dan pembaruan penting pada pengembangan aplikasi web **Rumah Singgah** (Platform Adopsi Hewan Peliharaan) — Kelompok 5 dicatat secara kronologis dalam berkas ini.
 
 ---
+## [1.4.1] - 2026-12-08
+### Ditambahkan
+- Menambahkan kerangka formulir standar pengajuan perubahan kode (`.github/PULL_REQUEST_TEMPLATE.md`) untuk mempermudah proses review dan kolaborasi tim pada repositori GitHub.
+
+---
 
 ## [1.4.0] - 2026-12-06
 ### Ditambahkan
