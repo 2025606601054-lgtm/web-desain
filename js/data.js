@@ -82,6 +82,34 @@ const DATA_AWAL = [
     tags: ["Vaksin", "Energik"],
     sifat: "Penuh energi, suka berlari di luar ruangan, dan cepat belajar trik baru.",
     cerita: "Max diserahkan oleh warga yang menemukannya di area perumahan. Ia sangat menyukai aktivitas luar ruangan dan cocok untuk keluarga aktif yang sering mengajak jalan sore."
+  },
+  {
+    id: 7,
+    nama: "Snowy",
+    jenis: "Kelinci",
+    usia: "Anak",
+    umur: "4 bulan",
+    emoji: "🐰",
+    foto: "assets/img/kelinci-snowy.jpg",
+    bg: "#E8F5E9",
+    status: "Tersedia",
+    tags: ["Jinak", "Bersih", "Suka Sayur"],
+    sifat: "Lembut, tenang, dan sangat suka melompat-lompat kecil saat diberi wortel segar.",
+    cerita: "Snowy dititipkan oleh mahasiswa yang harus kembali ke kampung halaman. Ia sudah terbiasa makan rumput hay dan pelet khusus kelinci dengan jadwal yang teratur."
+  },
+{
+    id: 8,
+    nama: "Boba",
+    jenis: "Kelinci",
+    usia: "Dewasa",
+    umur: "1 tahun 6 bulan",
+    emoji: "🐇",
+    foto: "assets/img/kelinci-boba.jpg",
+    bg: "#FFF3E0",
+    status: "Tersedia",
+    tags: ["Sehat", "Ramah", "Tenang"],
+    sifat: "Sangat penurut, tidak takut saat digendong, dan senang berbaring santai di tempat teduh.",
+    cerita: "Boba diselamatkan dari area kebun warga dalam kondisi kelelahan. Kini bulunya sudah tumbuh lebat dan bersih, siap menemani keluarga penyayang hewan di rumah baru."
   }
 ];
 
