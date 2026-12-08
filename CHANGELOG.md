@@ -2,6 +2,15 @@
 
 Semua perubahan dan pembaruan penting pada pengembangan aplikasi web **Rumah Singgah** (Platform Adopsi Hewan Peliharaan) — Kelompok 5 dicatat secara kronologis dalam berkas ini.
 
+## [Pembaruan] - 2026-12-09
+### Ditambahkan
+- Menambahkan kebijakan keamanan proyek pada file `SECURITY.md`.
+- Menambahkan konfigurasi standar penulisan kode pada `.editorconfig`.
+- Menambahkan data hewan kategori **Kelinci** (Snowy, Boba) dan **Burung** (Kiwi) beserta aset fotonya di `assets/img/` dan `js/data.js`.
+
+### Diubah
+- Memperbarui dropdown filter jenis hewan pada halaman `hewan.html` dengan menambahkan opsi **Burung** dan melengkapi meta deskripsi halaman.
+
 ---
 ## [1.4.1] - 2026-12-08
 ### Ditambahkan
