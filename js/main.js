@@ -31,6 +31,22 @@ document.body.insertAdjacentHTML(
   "beforeend",
   '<footer><div class="wrap">© 2026 Rumah Singgah. Tempat Penampungan Hewan.</div></footer>',
 );
+const FOTO_BG = [
+  "assets/img/kucing-luna.jpg",
+  "assets/img/anjing-bella.jpg",
+  "assets/img/kelinci-snowy.jpg",
+  "assets/img/burung-kiwi.jpg",
+  "assets/img/anjing-max.jpg",
+  "assets/img/kucing-milo.jpg",
+  "assets/img/kelinci-boba.jpg",
+  "assets/img/kucing-mochi.jpg",
+  "assets/img/anjing-bruno.jpg",
+];
+const bgSisi = (kelas, mulai) =>
+  `<div class="bg-hewan ${kelas}" aria-hidden="true">${FOTO_BG.filter((_, i) => i % 2 == mulai)
+    .map((f) => `<img src="${f}" alt="" loading="lazy">`)
+    .join("")}</div>`;
+document.body.insertAdjacentHTML("beforeend", bgSisi("kiri", 0) + bgSisi("kanan", 1));
 $("#theme").onclick = () => {
   const t = document.documentElement.dataset.theme == "dark" ? "light" : "dark";
   document.documentElement.dataset.theme = t;
