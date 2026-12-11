@@ -7,6 +7,9 @@
   --pri: #b9500a;
   --onpri: #fff;
   --sec: #2a6f6b;
+  --g1: #b9500a;
+  --g2: #c2255c;
+  --g3: #2a6f6b;
   --ok: #1f7a4d;
   --okbg: #dff3e8;
   --wt: #7a5a00;
@@ -23,6 +26,9 @@
   --pri: #f28c38;
   --onpri: #2a1706;
   --sec: #6cc3bd;
+  --g1: #f28c38;
+  --g2: #f06a8a;
+  --g3: #6cc3bd;
   --ok: #8fe0b3;
   --okbg: #1f3a2c;
   --wt: #f2d47a;
@@ -113,6 +119,16 @@ h2 {
 }
 h3 {
   margin: 0;
+}
+h1,
+h2 {
+  background: linear-gradient(90deg, var(--g1), var(--g2), var(--g3));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  width: fit-content;
+  max-width: 100%;
 }
 .lead {
   font-size: 1.15rem;
