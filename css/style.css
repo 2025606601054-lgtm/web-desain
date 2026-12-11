@@ -47,7 +47,7 @@ body {
   position: fixed;
   bottom: 0;
   height: 50vh;
-  width: min(36vw, 340px);
+  width: min(36vw, 600px);
   display: flex;
   flex-wrap: wrap-reverse;
   align-content: flex-start;
@@ -602,9 +602,12 @@ footer {
   width: 54px;
   height: 66px;
   border-radius: 50% 50% 48% 48%;
-  background: radial-gradient(circle at 32% 28%, #ffffffaa 0 10%, transparent 11%), var(--w);
+  background:
+    radial-gradient(circle at 32% 28%, #ffffffaa 0 10%, transparent 11%),
+    var(--w);
   translate: 0 -220px;
-  animation: balon-turun var(--t) linear var(--d) forwards,
+  animation:
+    balon-turun var(--t) linear var(--d) forwards,
     balon-goyang 2.2s ease-in-out var(--d) infinite alternate;
 }
 .balon::before {
@@ -663,7 +666,12 @@ footer {
   display: block;
   margin: 8px 0 18px;
   font: 700 clamp(1.4rem, 5vw, 2rem) / 1.25 var(--h);
-  background: linear-gradient(90deg, var(--g1, #b9500a), var(--g2, #c2255c), var(--g3, #2a6f6b));
+  background: linear-gradient(
+    90deg,
+    var(--g1, #b9500a),
+    var(--g2, #c2255c),
+    var(--g3, #2a6f6b)
+  );
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -742,3 +750,180 @@ footer {
   }
 }
 
+:root {
+  --nav1: #fff1dc;
+  --nav2: #ffe2c6;
+  --nav3: #ffd9d2;
+  --tombol-menu: #ffffffb3;
+  --garis-menu: #f0cba6;
+  --kabel: #8b6b4a;
+}
+[data-theme="dark"] {
+  --nav1: #2d221c;
+  --nav2: #3a2a20;
+  --nav3: #3a2430;
+  --tombol-menu: #ffffff12;
+  --garis-menu: #4a3c34;
+  --kabel: #bda78f;
+}
+.nav {
+  background: linear-gradient(90deg, var(--nav1), var(--nav2), var(--nav3));
+  box-shadow: 0 4px 14px #b9500a1a;
+}
+#menu a {
+  background: var(--tombol-menu);
+  border: 1px solid var(--garis-menu);
+  transition:
+    background 0.2s,
+    color 0.2s,
+    transform 0.2s;
+}
+#menu a:hover {
+  background: var(--pri);
+  border-color: var(--pri);
+  color: var(--onpri);
+  transform: translateY(-2px);
+}
+#menu a[aria-current] {
+  border-color: var(--sec);
+}
+#menu a[href="index.html"]::before {
+  content: "🏠 ";
+}
+#menu a[href="hewan.html"]::before {
+  content: "🐶 ";
+}
+#menu a[href="adopsi.html"]::before {
+  content: "💛 ";
+}
+#menu a[href="tambah.html"]::before {
+  content: "➕ ";
+}
+#menu a[href="tentang.html"]::before {
+  content: "ℹ️ ";
+}
+#theme,
+#burger {
+  background: var(--tombol-menu);
+  border-color: var(--garis-menu);
+}
+@media (max-width: 760px) {
+  #menu {
+    background: var(--nav2);
+  }
+}
+
+.lampu {
+  position: absolute;
+  top: 62px;
+  left: 0;
+  width: 100%;
+  height: 112px;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+}
+.lampu svg {
+  display: block;
+}
+.lampu path {
+  fill: none;
+  stroke: var(--kabel);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+.lampu line {
+  stroke: var(--kabel);
+  stroke-width: 1.5;
+}
+.lampu .k {
+  fill: var(--c);
+}
+.bohlam {
+  filter: drop-shadow(0 0 5px var(--c));
+  animation: lampu-kedip 1.8s ease-in-out var(--d) infinite alternate;
+}
+@keyframes lampu-kedip {
+  from {
+    opacity: 0.5;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bohlam {
+    animation: none;
+  }
+}
+
+#crop {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: grid;
+  place-items: center;
+  padding: 12px;
+  overflow: auto;
+  background: rgba(0, 0, 0, 0.6);
+}
+.crop-kartu {
+  width: min(96vw, 680px);
+  background: var(--card);
+  border-radius: 24px;
+  padding: 18px;
+  text-align: center;
+  box-shadow: 0 20px 60px #0006;
+}
+.crop-kartu .muted {
+  margin: 4px 0 12px;
+}
+.crop-stage {
+  width: 100%;
+  height: clamp(220px, 38vh, 340px);
+  border-radius: 16px;
+  overflow: hidden;
+  background: #222;
+}
+.crop-stage canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: crosshair;
+  touch-action: none;
+}
+.crop-zoom {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 14px 0 10px;
+}
+.crop-zoom input {
+  flex: 1;
+  accent-color: var(--pri);
+}
+.crop-prev {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  align-items: flex-end;
+  margin-bottom: 14px;
+}
+.crop-prev figure {
+  margin: 0;
+}
+.crop-prev canvas {
+  display: block;
+  border-radius: 10px;
+  background: #222;
+}
+.crop-prev figcaption {
+  margin-top: 4px;
+  font-size: 0.74rem;
+  color: var(--mut);
+}
+.crop-aksi {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
