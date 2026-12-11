@@ -41,6 +41,9 @@ const FOTO_BG = [
   "assets/img/kelinci-boba.jpg",
   "assets/img/kucing-mochi.jpg",
   "assets/img/anjing-bruno.jpg",
+  "assets/img/kucing1.jpg",
+  "assets/img/kucing2.jpg",
+  "assets/img/elang.jpg",
 ];
 const bgSisi = (kelas, mulai) =>
   `<div class="bg-hewan ${kelas}" aria-hidden="true">${FOTO_BG.filter((_, i) => i % 2 == mulai)
