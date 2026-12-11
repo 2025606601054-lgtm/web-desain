@@ -256,6 +256,7 @@ if ($("#form")) {
     $("#done").hidden = false;
     $("#done").innerHTML =
       `<h2>Pengajuan terkirim</h2><p>Terima kasih, ${d.nama}. Kami akan menghubungi ${d.email} dalam 1–2 hari kerja untuk mengatur kunjungan bertemu ${d.hewan}.</p><a class="btn" href="hewan.html">Lihat hewan lain</a>`;
+    pesta();
   };
 }
 
@@ -314,3 +315,118 @@ if ($("#kontak"))
     e.target.hidden = true;
     $("#kok").hidden = false;
   };
+function pesta() {
+  const lama = $("#pesta");
+  if (lama) lama.remove();
+  const warna = ["#e63946", "#f4a261", "#2a9d8f", "#457b9d", "#e9c46a", "#f06a8a", "#8e6bd8"];
+  const acak = (a, b) => a + Math.random() * (b - a);
+  const pilih = () => warna[Math.floor(Math.random() * warna.length)];
+  const hemat = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  const el = document.createElement("div");
+  el.id = "pesta";
+  // Balon turun
+  let balon = "";
+  for (let i = 0; i < (hemat ? 0 : 26); i++) {
+    balon += `<i class="balon" style="left:${acak(0, 95)}%;--w:${pilih()};--d:${acak(0, 3).toFixed(2)}s;--t:${acak(5, 9).toFixed(2)}s;scale:${acak(0.8, 1.4).toFixed(2)}"></i>`;
+  }
+  el.innerHTML = `${hemat ? "" : "<canvas></canvas>"}${balon}
+    <div class="pesta-kartu" role="status">
+      <div class="pesta-emoji">🎉🐾🎈</div>
+      <b>TERIMA KASIH TELAH ADOPSI HEWAN DI RUMAH SINGGAH</b>
+      <button class="btn sm" type="button">Tutup</button>
+    </div>`;
+  document.body.appendChild(el);
+  const tutup = () => {
+    akhir = true;
+    el.remove();
+  };
+  let akhir = false;
+  $(".pesta-kartu button", el).onclick = tutup;
+  setTimeout(tutup, 15000);
+  if (hemat) return;
+
+  const cv = $("canvas", el),
+    c = cv.getContext("2d");
+  let W, H;
+  const ukur = () => {
+    const r = devicePixelRatio || 1;
+    W = cv.width = innerWidth * r;
+    H = cv.height = innerHeight * r;
+    c.setTransform(r, 0, 0, r, 0, 0);
+    W = innerWidth;
+    H = innerHeight;
+  };
+  ukur();
+  const roket = [], percik = [], kertas = [];
+  const mulai = performance.now();
+  let berikut = 0;
+  const meledak = (x, y) => {
+    const w = pilih();
+    for (let i = 0; i < 70; i++) {
+      const a = (Math.PI * 2 * i) / 70,
+        s = acak(1.5, 5.5);
+      percik.push({ x, y, vx: Math.cos(a) * s, vy: Math.sin(a) * s, l: 1, w });
+    }
+  };
+  const gambar = (t) => {
+    if (akhir) return;
+    const lalu = t - mulai;
+    c.clearRect(0, 0, W, H);
+    if (lalu < 8000 && lalu > berikut) {
+      berikut = lalu + 450;
+      roket.push({ x: acak(W * 0.15, W * 0.85), y: H, ty: acak(H * 0.12, H * 0.45) });
+    }
+    if (lalu < 7000) {
+      for (let i = 0; i < 3; i++)
+        kertas.push({ x: acak(0, W), y: -10, vy: acak(2, 4.5), vx: acak(-1, 1), r: acak(0, 6), vr: acak(-0.2, 0.2), p: acak(6, 12), w: pilih() });
+    }
+    for (let i = roket.length - 1; i >= 0; i--) {
+      const r = roket[i];
+      r.y -= 9;
+      c.fillStyle = "#ffd166";
+      c.fillRect(r.x - 1.5, r.y, 3, 12);
+      if (r.y <= r.ty) {
+        meledak(r.x, r.y);
+        roket.splice(i, 1);
+      }
+    }
+    for (let i = percik.length - 1; i >= 0; i--) {
+      const p = percik[i];
+      p.x += p.vx;
+      p.y += p.vy;
+      p.vy += 0.06;
+      p.vx *= 0.985;
+      p.l -= 0.014;
+      if (p.l <= 0) {
+        percik.splice(i, 1);
+        continue;
+      }
+      c.globalAlpha = p.l;
+      c.fillStyle = p.w;
+      c.beginPath();
+      c.arc(p.x, p.y, 2.6, 0, 7);
+      c.fill();
+    }
+    c.globalAlpha = 1;
+    for (let i = kertas.length - 1; i >= 0; i--) {
+      const k = kertas[i];
+      k.x += k.vx + Math.sin(k.y / 30);
+      k.y += k.vy;
+      k.r += k.vr;
+      if (k.y > H + 20) {
+        kertas.splice(i, 1);
+        continue;
+      }
+      c.save();
+      c.translate(k.x, k.y);
+      c.rotate(k.r);
+      c.fillStyle = k.w;
+      c.fillRect(-k.p / 2, -k.p / 4, k.p, k.p / 2);
+      c.restore();
+    }
+    if (lalu < 16000) requestAnimationFrame(gambar);
+  };
+  requestAnimationFrame(gambar);
+  addEventListener("resize", ukur);
+}
