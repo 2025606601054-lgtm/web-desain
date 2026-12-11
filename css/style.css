@@ -37,6 +37,53 @@ body {
   color: var(--tx);
   font: 400 1rem/1.6 var(--b);
 }
+.bg-hewan {
+  position: fixed;
+  bottom: 0;
+  height: 50vh;
+  width: min(36vw, 340px);
+  display: flex;
+  flex-wrap: wrap-reverse;
+  align-content: flex-start;
+  gap: 8px;
+  padding: 8px;
+  overflow: hidden;
+  opacity: 0.3;
+  pointer-events: none;
+  z-index: -1;
+  -webkit-mask-image: linear-gradient(to top, #000 65%, transparent);
+  mask-image: linear-gradient(to top, #000 65%, transparent);
+}
+.bg-hewan.kiri {
+  left: 0;
+  justify-content: flex-start;
+}
+.bg-hewan.kanan {
+  right: 0;
+  justify-content: flex-end;
+}
+.bg-hewan img {
+  width: calc((100% - 16px) / 3);
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 3px solid #fff;
+  border-radius: 16px;
+}
+.bg-hewan img:nth-child(odd) {
+  transform: rotate(-3deg);
+}
+.bg-hewan img:nth-child(even) {
+  transform: rotate(3deg);
+}
+[data-theme="dark"] .bg-hewan {
+  opacity: 0.2;
+}
+@media (max-width: 760px) {
+  .bg-hewan {
+    height: 30vh;
+    opacity: 0.25;
+  }
+}
 .wrap {
   max-width: 1100px;
   margin: auto;
